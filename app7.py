@@ -1,0 +1,8 @@
+print(2==2)
+print(2!=2)
+print(2>2)
+print(2>=2)
+print(2<=2)
+print((3 <4)and (6<9))
+print((3 <4)and (6<9))
+print(not (6<9))

@@ -1,0 +1,5 @@
+print("salom, dunyo")
+print("men","python", "o'rgaayapma")
+print("oyna", "qora", "to'q", sep=",")
+print("bu birinchi satr:", end = " | ")
+print("bu ikkinchi satr:", end = "")
